@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+cryptography
+streamlit
+
+# Optional -- enables the PyTorch LSTM fusion model variant on hardware
+# that supports it (e.g., a Raspberry Pi 4 with a lightweight torch build).
+# The pipeline runs fully without this using the dependency-free
+# sliding-window fusion model.
+# torch
